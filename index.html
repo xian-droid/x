@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="Ian Catalán Inmobiliaria: asesoría cercana para encontrar el hogar que se siente como tuyo.">
+  <title>Ian Catalán Inmobiliaria — Encuentra tu lugar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Ian Catalán Inmobiliaria, inicio">
+      <span class="brand-mark" aria-hidden="true">IC<span>.</span></span>
+      <span class="brand-name">IAN CATALÁN<small>INMOBILIARIA</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#propiedades">Propiedades</a>
+      <a href="#nosotros">Nuestra esencia</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cta" href="#propiedades">Encuentra tu hogar <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Casa contemporánea rodeada de vegetación"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light"><span></span> INMOBILIARIA · PERSONAS PRIMERO</p>
+        <h1 id="hero-title">No buscamos<br>casas. <em>Encontramos</em><br>tu lugar.</h1>
+        <p class="hero-copy">Un hogar es mucho más que una dirección. Te acompañamos a encontrar el espacio donde comienza tu próxima historia.</p>
+        <a class="button button-light" href="#propiedades">Descubre nuestros espacios <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>Un lugar para<br>todo lo que viene.</span></div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="intro section-pad" id="nosotros">
+      <div class="intro-label"><span class="eyebrow">NUESTRA ESENCIA</span><span class="small-rule"></span></div>
+      <div class="intro-main">
+        <h2>Creemos en el hogar<br>que <em>te hace sentir.</em></h2>
+        <div class="intro-bottom">
+          <p>Por eso escuchamos antes de buscar. Conectamos personas con espacios que se sienten propios, con asesoría honesta y cercana en cada paso.</p>
+          <a class="text-link" href="#contacto">Conversemos <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="intro-watermark" aria-hidden="true">IC.</div>
+    </section>
+
+    <section class="properties section-pad" id="propiedades">
+      <div class="section-heading">
+        <div><p class="eyebrow">UNA SELECCIÓN PARA TI</p><h2>Espacios con <em>alma.</em></h2></div>
+        <p>Cada hogar tiene algo especial.<br>El tuyo está por descubrirse.</p>
+      </div>
+      <div class="property-grid">
+        <a class="property-card property-large" href="#contacto" aria-label="Consultar por refugio entre árboles">
+          <div class="property-image" style="--image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85')"></div>
+          <span class="property-tag">ENCUENTRA TU LUGAR</span>
+          <div class="property-info"><div><h3>Un refugio entre árboles</h3><p>Arquitectura cálida · Luz natural</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="property-card" href="#contacto" aria-label="Consultar por calma en la ciudad">
+          <div class="property-image" style="--image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')"></div>
+          <span class="property-tag">ESPACIOS QUE INSPIRAN</span>
+          <div class="property-info"><div><h3>Calma en la ciudad</h3><p>Diseño contemporáneo · Amplitud</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="property-card" href="#contacto" aria-label="Consultar por casa moderna para compartir">
+          <div class="property-image" style="--image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85')"></div>
+          <span class="property-tag">UN NUEVO COMIENZO</span>
+          <div class="property-info"><div><h3>Hecho para compartir</h3><p>Detalles únicos · Vida tranquila</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+      <p class="property-disclaimer">Imágenes referenciales. Cuéntanos qué estás buscando y encontraremos opciones para ti.</p>
+    </section>
+
+    <section class="promise" aria-labelledby="promise-title">
+      <div class="promise-image" role="img" aria-label="Interior sereno de un hogar bañado por luz natural"></div>
+      <div class="promise-content"><p class="eyebrow light">MÁS QUE UNA PROPIEDAD</p><h2 id="promise-title">Un hogar no se elige.<br><em>Se siente.</em></h2><p>Te acompañamos con dedicación, transparencia y atención a lo que realmente importa: encontrar un lugar que vaya contigo.</p><a class="button button-outline" href="#contacto">Hablemos de tu próximo hogar <span aria-hidden="true">↗</span></a></div>
+      <span class="promise-number" aria-hidden="true">01</span>
+    </section>
+
+    <section class="contact section-pad" id="contacto">
+      <div class="contact-heading"><p class="eyebrow">EL PRIMER PASO</p><h2>Tu próxima historia<br>puede <em>comenzar aquí.</em></h2><p>Cuéntanos un poco de lo que imaginas. Nos encantará ayudarte a encontrarlo.</p></div>
+      <form class="contact-form" id="contact-form">
+        <label>Tu nombre<input name="nombre" type="text" autocomplete="name" placeholder="¿Cómo te llamas?" required></label>
+        <label>Tu correo<input name="correo" type="email" autocomplete="email" placeholder="hola@ejemplo.com" required></label>
+        <label>¿Qué estás buscando?<textarea name="mensaje" rows="3" placeholder="Cuéntanos cómo imaginas tu próximo hogar..." required></textarea></label>
+        <button class="button button-dark" type="submit">Empezar la conversación <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Al enviar, se abrirá tu aplicación de correo para completar el envío.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">IC<span>.</span></span><span class="brand-name">IAN CATALÁN<small>INMOBILIARIA</small></span></a>
+    <p>Hogares con intención. Personas primero.</p>
+    <a class="back-top" href="#inicio">Volver arriba ↑</a>
+    <span class="copyright">© <span id="year"></span> Ian Catalán Inmobiliaria</span>
+  </footer>
+</body>
+</html>
